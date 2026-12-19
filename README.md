@@ -13,6 +13,7 @@ Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imag
 4. **Botón flotante:** tócalo para abrir el cajón de apps y arrástralo para moverlo.
    - Las apps se agrupan solas en carpetas: **Google, Juegos, Emuladores, Ports y Otras**.
    - **Mantén pulsada una app** → *Mover a…* para cambiarla de carpeta. Los ports se colocan así, a mano.
+   - El botón **◐** abre una barra para ajustar la **opacidad** del cajón.
 5. **Doble toque** sobre una imagen → *Quitar esta imagen*.
 6. **Pulsación larga** para ocultar la app. Vuelve con su icono.
 
