@@ -13,8 +13,9 @@ Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imag
 4. **Botón flotante:** tócalo para abrir el cajón de apps y arrástralo para moverlo.
    - Las apps se agrupan solas en carpetas: **Google, Juegos, Emuladores, Ports y Otras**.
    - **Mantén pulsada una app** → *Mover a…* para cambiarla de carpeta. Los ports se colocan así, a mano.
-   - El botón **◐** abre una barra para ajustar la **opacidad** del cajón.
-   - El botón **◔** abre el **medidor de rendimiento**: un panel de cristal con los **FPS reales** del juego de arriba, **CPU** y **GPU** (uso y temperatura), **RAM** y **batería** (con el tiempo que queda). Se cierra con la **✕** o tocándolo. Solo mide mientras está abierto, así que no gasta batería de más.
+   - El icono del **cuadro medio transparente** abre una barra para ajustar la **opacidad** del cajón y del medidor.
+   - El icono del **velocímetro** abre el **medidor de rendimiento**: un panel de cristal con los **FPS reales** del juego de arriba, **CPU** y **GPU** (uso y temperatura), **RAM** y **batería** (con el tiempo que queda). Se cierra con la **✕** o tocándolo. Solo mide mientras está abierto, así que no gasta batería de más.
+   - Si tienes **ClusterTune**, el medidor muestra botones para cambiar de perfil: **Stock, Small, Medium y Large**. La primera vez ClusterTune te pide permiso: pulsa *Allow*, toca cualquier perfil y *Save*. Si no tienes ClusterTune, los botones no aparecen.
 5. **Doble toque** sobre una imagen → *Quitar esta imagen*.
 6. **Pulsación larga** para ocultar la app. Vuelve con su icono.
 
