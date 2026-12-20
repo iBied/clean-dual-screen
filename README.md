@@ -23,6 +23,8 @@ Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imag
 
 Para que se abra sola al encender la consola: doble toque → *Abrir al encender la consola* y activa **Mostrar sobre otras apps**.
 
+Desde la **v1.7** la app te avisa sola cuando hay una versión nueva y la instala con un toque. Si vienes de una versión anterior, descarga esta una vez a mano.
+
 ## A tener en cuenta
 - Necesita **Android 12 o superior** y **dos pantallas**.
 - Probada en la **Retroid Pocket Duo**. En otras consolas puede comportarse distinto.
