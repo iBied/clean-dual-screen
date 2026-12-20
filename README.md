@@ -14,6 +14,7 @@ Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imag
    - Las apps se agrupan solas en carpetas: **Google, Juegos, Emuladores, Ports y Otras**.
    - **Mantén pulsada una app** → *Mover a…* para cambiarla de carpeta. Los ports se colocan así, a mano.
    - El botón **◐** abre una barra para ajustar la **opacidad** del cajón.
+   - El botón **◔** abre el **medidor de rendimiento**: un panel de cristal con los **FPS reales** del juego de arriba, **CPU** y **GPU** (uso y temperatura), **RAM** y **batería** (con el tiempo que queda). Se cierra con la **✕** o tocándolo. Solo mide mientras está abierto, así que no gasta batería de más.
 5. **Doble toque** sobre una imagen → *Quitar esta imagen*.
 6. **Pulsación larga** para ocultar la app. Vuelve con su icono.
 
@@ -23,6 +24,7 @@ Para que se abra sola al encender la consola: doble toque → *Abrir al encender
 - Necesita **Android 12 o superior** y **dos pantallas**.
 - Probada en la **Retroid Pocket Duo**. En otras consolas puede comportarse distinto.
 - **No trae imágenes:** pones las tuyas.
+- En el medidor, si la consola tiene la GPU a frecuencia fija (modo rendimiento alto), el sistema no da su % de uso: verás los MHz y la temperatura.
 - Si pulsas *Inicio* en la pantalla de abajo, se cierra y hay que volver a abrirla.
 
 ▶ [Suscríbete a iBied en YouTube](https://www.youtube.com/@iBied?sub_confirmation=1)
