@@ -30,6 +30,7 @@ Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y c
 **Reloj** de cristal, **Seguir jugando** (los últimos juegos y emuladores que abriste desde la app), **batería** y **almacenamiento** (con la microSD).
 - Abre el cajón y toca el icono de arriba a la izquierda para ponerlos.
 - **Mantén pulsado** un widget para moverlo. Con la esquina cambias su tamaño, con el panel el color y la opacidad, y con la **✕** lo quitas.
+- Sobre un fondo claro, los que no llevan tarjeta se escriben en oscuro.
 - Van en la pantalla del cajón: arriba si la app es tu inicio, y abajo si no lo es.
 
 <img src="capturas/16-widgets.jpg" alt="Widgets en la pantalla de arriba" width="49%"> <img src="capturas/17-editar-widget.jpg" alt="Color y opacidad de un widget" width="49%">
@@ -37,9 +38,11 @@ Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y c
 ## Cómo se usa
 1. Descarga [CleanDualScreen.apk](https://github.com/iBied/clean-dual-screen/releases/latest/download/CleanDualScreen.apk), instálalo y ábrelo. Aparece en la pantalla de abajo.
 2. **Doble toque** → *Añadir fondos*: **imágenes, GIF o WebP animados y vídeos** (en bucle y sin sonido). Puedes elegir varios a la vez.
-   - Trae **11 fondos de ejemplo** para cada pantalla, 7 animados y 4 fijos. Dos son parejas que cruzan de una pantalla a la otra: *Rainbow*, a juego con la AYN Thor Rainbow, y *16Bit*, a juego con la Retroid Pocket Duo 16Bit. Con el mismo doble toque los quitas o los vuelves a poner; si ya usabas la app, *Añadir fondos de ejemplo*.
+   - Trae **14 fondos de ejemplo** para cada pantalla, 10 animados y 4 fijos. Cinco son parejas que cruzan de una pantalla a la otra: *Rainbow*, a juego con la AYN Thor Rainbow; *16Bit*, a juego con la Retroid Pocket Duo 16Bit; y, nuevos en la v2.2, *Color*, *Grafito* y *Mono*, para la Anbernic RG DDS. Con el mismo doble toque los quitas o los vuelves a poner; si ya usabas la app, *Añadir fondos de ejemplo*.
 
    <img src="capturas/12-fondos.jpg" alt="Otros 9 fondos de ejemplo" width="60%"> <img src="capturas/19-duo.jpg" alt="Fondo 16Bit en la Retroid Pocket Duo" width="36%">
+
+   <img src="capturas/20-dds.jpg" alt="Color, Grafito y Mono en la Anbernic RG DDS" width="98%">
 
 3. **Desliza** a izquierda o derecha para cambiar de fondo.
 4. **Botón flotante:** tócalo para abrir el cajón de apps y arrástralo para moverlo.
@@ -94,10 +97,11 @@ Si Android te pide elegir una aplicación de inicio, o *Clean Dual Screen* sale 
 
 ## A tener en cuenta
 - Necesita **Android 12 o superior** y **dos pantallas**.
-- Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor** y la **Retroid Pocket Duo** y con otros tamaños simulados.
+- Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor**, la **Retroid Pocket Duo** y la **Anbernic RG DDS** y con otros tamaños simulados.
 - Los **fondos de ejemplo** son originales y se publican como [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es): úsalos como quieras.
 - Los **vídeos y GIF** gastan más batería que una imagen, también mientras juegas. Cada uno se para cuando otra app tapa su pantalla. Que un vídeo se vea depende de los formatos que admita tu consola.
 - Con un fondo animado, los **FPS** del medidor pueden salir más altos que los del juego: en consolas como la AYN Thor el sistema cuenta las dos pantallas juntas. Para medir un juego, pon una imagen fija abajo.
+- En la **Anbernic RG DDS** el medidor no muestra los FPS ni la CPU (salen como `--`): su Android no deja que las apps los lean.
 - En el medidor, si la consola tiene la GPU a frecuencia fija (modo rendimiento alto), el sistema no da su % de uso: verás los MHz y la temperatura.
 - Si no la usas como inicio y pulsas *Inicio* en la pantalla de abajo, se cierra y hay que volver a abrirla.
 
