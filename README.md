@@ -4,7 +4,7 @@
 
 # Clean Dual Screen · iBied 🔥
 
-Un inicio limpio para consolas Android de **dos pantallas**: un fondo en cada una (imagen, GIF o vídeo), las apps en un cajón de cristal y, abajo, la música y el rendimiento de tu juego.
+Un inicio limpio para consolas Android de **dos pantallas**: un fondo en cada una (imagen, GIF o vídeo), las apps en un cajón de cristal, widgets y, abajo, la música y el rendimiento de tu juego.
 
 Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y conserva tus fondos y ajustes.
 
@@ -14,7 +14,7 @@ Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y c
 
 ## Dos formas de usarla
 **Como inicio de las dos pantallas** (nuevo en la v2.0): doble toque → *Usar como inicio en las dos pantallas*.
-- **Arriba:** su propio fondo y el cajón de apps. También se maneja con el mando.
+- **Arriba:** su propio fondo, el cajón de apps y los widgets. También se maneja con el mando.
 - **Abajo:** su propio fondo y los botones de rendimiento y música.
 - Para abrir una app en la pantalla de abajo, **mantenla pulsada** en el cajón → *Abrir en la pantalla de abajo*.
 - Se abre sola al encender, y el botón de inicio de cada pantalla vuelve a la suya.
@@ -26,20 +26,32 @@ Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y c
 
 <img src="capturas/1-limpia.jpg" alt="Pantalla de abajo limpia" width="49%"> <img src="capturas/11-video.jpg" alt="Vídeo de fondo con el medidor y el reproductor" width="49%">
 
+## Widgets (nuevo en la v2.1)
+**Reloj** de cristal, **Seguir jugando** (los últimos juegos y emuladores que abriste desde la app), **batería** y **almacenamiento** (con la microSD).
+- Abre el cajón y toca el icono de arriba a la izquierda para ponerlos.
+- **Mantén pulsado** un widget para moverlo. Con la esquina cambias su tamaño, con el panel el color y la opacidad, y con la **✕** lo quitas.
+- Van en la pantalla del cajón: arriba si la app es tu inicio, y abajo si no lo es.
+
+<img src="capturas/16-widgets.jpg" alt="Widgets en la pantalla de arriba" width="49%"> <img src="capturas/17-editar-widget.jpg" alt="Color y opacidad de un widget" width="49%">
+
 ## Cómo se usa
 1. Descarga [CleanDualScreen.apk](https://github.com/iBied/clean-dual-screen/releases/latest/download/CleanDualScreen.apk), instálalo y ábrelo. Aparece en la pantalla de abajo.
 2. **Doble toque** → *Añadir fondos*: **imágenes, GIF o WebP animados y vídeos** (en bucle y sin sonido). Puedes elegir varios a la vez.
-   - Trae **10 fondos de ejemplo** para cada pantalla, 6 animados y 4 fijos. El *Rainbow* es una pareja: las cintas cruzan de una pantalla a la otra, a juego con la AYN Thor Rainbow. Con el mismo doble toque los quitas o los vuelves a poner; si ya usabas la app, *Añadir fondos de ejemplo*.
+   - Trae **11 fondos de ejemplo** para cada pantalla, 7 animados y 4 fijos. Dos son parejas que cruzan de una pantalla a la otra: *Rainbow*, a juego con la AYN Thor Rainbow, y *16Bit*, a juego con la Retroid Pocket Duo 16Bit. Con el mismo doble toque los quitas o los vuelves a poner; si ya usabas la app, *Añadir fondos de ejemplo*.
 
-   <img src="capturas/12-fondos.jpg" alt="Otros 9 fondos de ejemplo" width="66%">
+   <img src="capturas/12-fondos.jpg" alt="Otros 9 fondos de ejemplo" width="60%"> <img src="capturas/19-duo.jpg" alt="Fondo 16Bit en la Retroid Pocket Duo" width="36%">
 
 3. **Desliza** a izquierda o derecha para cambiar de fondo.
 4. **Botón flotante:** tócalo para abrir el cajón de apps y arrástralo para moverlo.
    - Las apps se agrupan solas en carpetas: **Google, Juegos, Emuladores, Ports y Otras**.
    - **Mantén pulsada una app** → *Mover a…* para cambiarla de carpeta. Los ports se colocan así, a mano.
+   - **Nueva carpeta** crea las tuyas: ponles nombre y elige sus apps.
+   - **Mantén pulsada una carpeta** para cambiarle el nombre, elegir sus apps o cuántas se ven sin abrirla (**4, 6, 8 o todas**). Las tuyas también se pueden eliminar; sus apps vuelven a su carpeta de siempre.
    - El icono del **cuadro medio transparente** abre una barra para ajustar la **opacidad** del cajón.
 
    <img src="capturas/2-cajon.jpg" alt="Cajón de apps" width="32%"> <img src="capturas/3-carpeta.jpg" alt="Una carpeta abierta" width="32%"> <img src="capturas/4-mover.jpg" alt="Mover una app de carpeta" width="32%">
+
+   <img src="capturas/18-carpeta.jpg" alt="Ajustes de una carpeta" width="49%">
 
 5. **Botón del velocímetro** (encima del botón del cajón, y se mueve con él): abre el **medidor de rendimiento**, un panel de cristal con los **FPS reales** del juego de arriba, **CPU** y **GPU** (uso y temperatura), **RAM** y **batería** (con el tiempo que queda). Se cierra con la **✕**, tocándolo o con el mismo botón. Solo mide mientras está abierto, así que no gasta batería de más.
    - Sus textos toman el **color de tu fondo de pantalla** (el que más contrasta). Con el botón **arcoíris**, al lado de la ✕, eliges un **color fijo** de la paleta o vuelves al automático (**A**).
@@ -79,7 +91,7 @@ adb shell appops set com.ibied.fondo ACCESS_RESTRICTED_SETTINGS allow
 
 ## A tener en cuenta
 - Necesita **Android 12 o superior** y **dos pantallas**.
-- Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor** y la **Retroid Pocket Duo** (desde la v1.8, solo en la Thor), y con otros tamaños simulados.
+- Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor** y la **Retroid Pocket Duo** y con otros tamaños simulados.
 - Los **fondos de ejemplo** son originales y se publican como [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es): úsalos como quieras.
 - Los **vídeos y GIF** gastan más batería que una imagen, también mientras juegas. Cada uno se para cuando otra app tapa su pantalla. Que un vídeo se vea depende de los formatos que admita tu consola.
 - Con un fondo animado, los **FPS** del medidor pueden salir más altos que los del juego: en consolas como la AYN Thor el sistema cuenta las dos pantallas juntas. Para medir un juego, pon una imagen fija abajo.
