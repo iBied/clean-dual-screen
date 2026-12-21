@@ -1,22 +1,37 @@
 <p align="center">
-  <img src="logo.png" alt="Clean Second Screen" width="160">
+  <img src="logo.png" alt="Clean Dual Screen" width="160">
 </p>
 
-# Clean Second Screen · iBied 🔥
+# Clean Dual Screen · iBied 🔥
 
-Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imagen, GIF o vídeo a pantalla completa y las apps escondidas en un cajón.
+Un inicio limpio para consolas Android de **dos pantallas**: un fondo en cada una (imagen, GIF o vídeo), las apps en un cajón de cristal y, abajo, la música y el rendimiento de tu juego.
+
+Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y conserva tus fondos y ajustes.
 
 <p align="center">
-  <img src="capturas/1-limpia.jpg" alt="Pantalla de abajo limpia" width="49%">
-  <img src="capturas/11-video.jpg" alt="Vídeo de fondo con el medidor y el reproductor" width="49%">
+  <img src="capturas/13-dos-pantallas.jpg" alt="Las dos pantallas con el fondo Rainbow" width="80%">
 </p>
 
-## Cómo se usa
-1. Descarga [CleanSecondScreen.apk](https://github.com/iBied/clean-second-screen/releases/latest/download/CleanSecondScreen.apk), instálalo y ábrelo. Aparece en la pantalla de abajo.
-2. **Doble toque** → *Añadir fondos*: **imágenes, GIF o WebP animados y vídeos** (en bucle y sin sonido). Puedes elegir varios a la vez.
-   - Trae **9 fondos de ejemplo**, 5 animados y 4 fijos. Con el mismo doble toque los quitas o los vuelves a poner; si ya usabas la app, *Añadir fondos de ejemplo*.
+## Dos formas de usarla
+**Como inicio de las dos pantallas** (nuevo en la v2.0): doble toque → *Usar como inicio en las dos pantallas*.
+- **Arriba:** su propio fondo y el cajón de apps. También se maneja con el mando.
+- **Abajo:** su propio fondo y los botones de rendimiento y música.
+- Para abrir una app en la pantalla de abajo, **mantenla pulsada** en el cajón → *Abrir en la pantalla de abajo*.
+- Se abre sola al encender, y el botón de inicio de cada pantalla vuelve a la suya.
+- Para volver a tu inicio de antes: doble toque → *Usar otra pantalla de inicio*.
 
-   <img src="capturas/12-fondos.jpg" alt="Los 9 fondos de ejemplo" width="66%">
+<img src="capturas/14-cajon-arriba.jpg" alt="Cajón de apps en la pantalla de arriba" width="49%"> <img src="capturas/15-abrir-abajo.jpg" alt="Abrir una app en la pantalla de abajo" width="49%">
+
+**Solo en la pantalla de abajo**, como hasta ahora: ábrela con su icono y arriba sigue tu inicio de siempre. Ahí el cajón está abajo.
+
+<img src="capturas/1-limpia.jpg" alt="Pantalla de abajo limpia" width="49%"> <img src="capturas/11-video.jpg" alt="Vídeo de fondo con el medidor y el reproductor" width="49%">
+
+## Cómo se usa
+1. Descarga [CleanDualScreen.apk](https://github.com/iBied/clean-dual-screen/releases/latest/download/CleanDualScreen.apk), instálalo y ábrelo. Aparece en la pantalla de abajo.
+2. **Doble toque** → *Añadir fondos*: **imágenes, GIF o WebP animados y vídeos** (en bucle y sin sonido). Puedes elegir varios a la vez.
+   - Trae **10 fondos de ejemplo** para cada pantalla, 6 animados y 4 fijos. El *Rainbow* es una pareja: las cintas cruzan de una pantalla a la otra, a juego con la AYN Thor Rainbow. Con el mismo doble toque los quitas o los vuelves a poner; si ya usabas la app, *Añadir fondos de ejemplo*.
+
+   <img src="capturas/12-fondos.jpg" alt="Otros 9 fondos de ejemplo" width="66%">
 
 3. **Desliza** a izquierda o derecha para cambiar de fondo.
 4. **Botón flotante:** tócalo para abrir el cajón de apps y arrástralo para moverlo.
@@ -45,11 +60,11 @@ Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imag
 
    <img src="capturas/10-menu.jpg" alt="Menú" width="49%">
 
-8. **Pulsación larga** para ocultar la app. Vuelve con su icono.
+8. **Pulsación larga** para ocultar la app. Vuelve con su icono. (Si es tu inicio, abre el menú.)
 
-Para que se abra sola al encender la consola: doble toque → *Abrir al encender la consola* y activa **Mostrar sobre otras apps**.
+Si no la usas como inicio y quieres que se abra sola al encender la consola: doble toque → *Abrir al encender la consola* y activa **Mostrar sobre otras apps**.
 
-Desde la **v1.7** la app te avisa sola cuando hay una versión nueva y la instala con un toque. Si vienes de una versión anterior, descarga esta una vez a mano.
+Desde la **v1.7** la app te avisa sola, y desde la **v2.0** lo comprueba también cada pocas horas, cuando hay una versión nueva y la instala con un toque. Si vienes de una versión anterior, descarga esta una vez a mano.
 
 ## Si sale «Ajuste restringido»
 Desde Android 13, el sistema bloquea el acceso a notificaciones en las apps instaladas desde fuera de Google Play. Solo hace falta quitarlo si quieres el reproductor:
@@ -64,11 +79,11 @@ adb shell appops set com.ibied.fondo ACCESS_RESTRICTED_SETTINGS allow
 
 ## A tener en cuenta
 - Necesita **Android 12 o superior** y **dos pantallas**.
-- Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor** y la **Retroid Pocket Duo** (la v1.8 y la v1.9, en la Thor), y con otros tamaños simulados.
+- Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor** y la **Retroid Pocket Duo** (desde la v1.8, solo en la Thor), y con otros tamaños simulados.
 - Los **fondos de ejemplo** son originales y se publican como [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es): úsalos como quieras.
-- Los **vídeos y GIF** gastan más batería que una imagen, también mientras juegas. Con la pantalla de abajo tapada por otra app se paran. Que un vídeo se vea depende de los formatos que admita tu consola.
-- Con un fondo animado, los **FPS** del medidor pueden salir más altos que los del juego: en consolas como la AYN Thor el sistema cuenta las dos pantallas juntas. Para medir un juego, pon una imagen fija.
+- Los **vídeos y GIF** gastan más batería que una imagen, también mientras juegas. Cada uno se para cuando otra app tapa su pantalla. Que un vídeo se vea depende de los formatos que admita tu consola.
+- Con un fondo animado, los **FPS** del medidor pueden salir más altos que los del juego: en consolas como la AYN Thor el sistema cuenta las dos pantallas juntas. Para medir un juego, pon una imagen fija abajo.
 - En el medidor, si la consola tiene la GPU a frecuencia fija (modo rendimiento alto), el sistema no da su % de uso: verás los MHz y la temperatura.
-- Si pulsas *Inicio* en la pantalla de abajo, se cierra y hay que volver a abrirla.
+- Si no la usas como inicio y pulsas *Inicio* en la pantalla de abajo, se cierra y hay que volver a abrirla.
 
 ▶ [Suscríbete a iBied en YouTube](https://www.youtube.com/@iBied?sub_confirmation=1)
