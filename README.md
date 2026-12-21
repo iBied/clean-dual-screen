@@ -4,16 +4,20 @@
 
 # Clean Second Screen · iBied 🔥
 
-Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imagen a pantalla completa y las apps escondidas en un cajón.
+Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imagen, GIF o vídeo a pantalla completa y las apps escondidas en un cajón.
 
 <p align="center">
   <img src="capturas/1-limpia.jpg" alt="Pantalla de abajo limpia" width="49%">
-  <img src="capturas/9-medidor-y-musica.jpg" alt="Medidor y reproductor de música" width="49%">
+  <img src="capturas/11-video.jpg" alt="Vídeo de fondo con el medidor y el reproductor" width="49%">
 </p>
 
 ## Cómo se usa
 1. Descarga [CleanSecondScreen.apk](https://github.com/iBied/clean-second-screen/releases/latest/download/CleanSecondScreen.apk), instálalo y ábrelo. Aparece en la pantalla de abajo.
-2. **Doble toque** → *Añadir imágenes*. Puedes elegir varias a la vez.
+2. **Doble toque** → *Añadir fondos*: **imágenes, GIF o WebP animados y vídeos** (en bucle y sin sonido). Puedes elegir varios a la vez.
+   - Trae **9 fondos de ejemplo**, 5 animados y 4 fijos. Con el mismo doble toque los quitas o los vuelves a poner; si ya usabas la app, *Añadir fondos de ejemplo*.
+
+   <img src="capturas/12-fondos.jpg" alt="Los 9 fondos de ejemplo" width="66%">
+
 3. **Desliza** a izquierda o derecha para cambiar de fondo.
 4. **Botón flotante:** tócalo para abrir el cajón de apps y arrástralo para moverlo.
    - Las apps se agrupan solas en carpetas: **Google, Juegos, Emuladores, Ports y Otras**.
@@ -35,9 +39,9 @@ Deja limpia la pantalla inferior de tu consola Android de dos pantallas: tu imag
    - Si una flecha sale **apagada**, es que tu app de música no permite esa acción (por ejemplo, *anterior* en Spotify sin Premium).
    - Si sale *Volumen no disponible ahora*, la app de música no deja controlar su sonido en ese momento: pasa en los anuncios de Spotify, y a veces basta con pausar y reanudar. Con los navegadores no se puede.
 
-   <img src="capturas/8-musica.jpg" alt="Reproductor de música" width="49%">
+   <img src="capturas/8-musica.jpg" alt="Reproductor de música" width="49%"> <img src="capturas/9-medidor-y-musica.jpg" alt="Medidor y reproductor juntos" width="49%">
 
-7. **Doble toque** sobre una imagen → *Quitar esta imagen*.
+7. **Doble toque** sobre un fondo → *Quitar este fondo*.
 
    <img src="capturas/10-menu.jpg" alt="Menú" width="49%">
 
@@ -60,8 +64,10 @@ adb shell appops set com.ibied.fondo ACCESS_RESTRICTED_SETTINGS allow
 
 ## A tener en cuenta
 - Necesita **Android 12 o superior** y **dos pantallas**.
-- Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor** y la **Retroid Pocket Duo** (la v1.8, en la Thor), y con otros tamaños simulados.
-- **No trae imágenes:** pones las tuyas.
+- Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor** y la **Retroid Pocket Duo** (la v1.8 y la v1.9, en la Thor), y con otros tamaños simulados.
+- Los **fondos de ejemplo** son originales y se publican como [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es): úsalos como quieras.
+- Los **vídeos y GIF** gastan más batería que una imagen, también mientras juegas. Con la pantalla de abajo tapada por otra app se paran. Que un vídeo se vea depende de los formatos que admita tu consola.
+- Con un fondo animado, los **FPS** del medidor pueden salir más altos que los del juego: en consolas como la AYN Thor el sistema cuenta las dos pantallas juntas. Para medir un juego, pon una imagen fija.
 - En el medidor, si la consola tiene la GPU a frecuencia fija (modo rendimiento alto), el sistema no da su % de uso: verás los MHz y la temperatura.
 - Si pulsas *Inicio* en la pantalla de abajo, se cierra y hay que volver a abrirla.
 
