@@ -76,7 +76,7 @@ Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y c
 
 Si no la usas como inicio y quieres que se abra sola al encender la consola: doble toque → *Abrir al encender la consola* y activa **Mostrar sobre otras apps**.
 
-Desde la **v1.7** la app te avisa sola, y desde la **v2.0** lo comprueba también cada pocas horas, cuando hay una versión nueva y la instala con un toque. Si vienes de una versión anterior, descarga esta una vez a mano.
+Cuando hay una versión nueva, la app te avisa sola y la instala con un toque. Desde la **v2.1.1** lo mira cada hora y en cuanto hay internet, y también puedes pedírselo: doble toque → *Buscar actualizaciones*. Si vienes de una versión anterior a la v1.7, descarga esta una vez a mano.
 
 ## Si sale «Ajuste restringido»
 Desde Android 13, el sistema bloquea el acceso a notificaciones en las apps instaladas desde fuera de Google Play. Solo hace falta quitarlo si quieres el reproductor:
@@ -88,6 +88,9 @@ Si tu consola no muestra ese menú (pasa en la AYN Thor), se puede quitar desde 
 ```
 adb shell appops set com.ibied.fondo ACCESS_RESTRICTED_SETTINGS allow
 ```
+
+## Si deja de ser tu inicio
+Si Android te pide elegir una aplicación de inicio, o *Clean Dual Screen* sale marcada en los ajustes pero no se abre: **Ajustes → Aplicaciones → Aplicaciones predeterminadas → Aplicación de inicio**, elige otra y después vuelve a elegir *Clean Dual Screen*.
 
 ## A tener en cuenta
 - Necesita **Android 12 o superior** y **dos pantallas**.
