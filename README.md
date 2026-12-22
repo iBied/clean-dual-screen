@@ -47,7 +47,8 @@ Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y c
 3. **Desliza** a izquierda o derecha para cambiar de fondo.
 4. **Botón flotante:** tócalo para abrir el cajón de apps y arrástralo para moverlo.
    - Las apps se agrupan solas en carpetas: **Google, Juegos, Emuladores, Ports y Otras**.
-   - **Mantén pulsada una app** → *Mover a…* para cambiarla de carpeta. Los ports se colocan así, a mano.
+   - **Mantén pulsada una app** → *Mover a otra carpeta*. Los ports se colocan así, a mano.
+   - **Mantén pulsada una app** → *Desinstalar* (nuevo en la v2.3). Android te pide confirmarlo; en las apps que vienen con la consola no aparece.
    - **Nueva carpeta** crea las tuyas: ponles nombre y elige sus apps.
    - **Mantén pulsada una carpeta** para cambiarle el nombre, elegir sus apps o cuántas se ven sin abrirla (**4, 6, 8 o todas**). Las tuyas también se pueden eliminar; sus apps vuelven a su carpeta de siempre.
    - El icono del **cuadro medio transparente** abre una barra para ajustar la **opacidad** del cajón.
@@ -59,6 +60,9 @@ Antes se llamaba *Clean Second Screen*. Es la misma app: se actualiza encima y c
 5. **Botón del velocímetro** (encima del botón del cajón, y se mueve con él): abre el **medidor de rendimiento**, un panel de cristal con los **FPS reales** del juego de arriba, **CPU** y **GPU** (uso y temperatura), **RAM** y **batería** (con el tiempo que queda). Se cierra con la **✕**, tocándolo o con el mismo botón. Solo mide mientras está abierto, así que no gasta batería de más.
    - Sus textos toman el **color de tu fondo de pantalla** (el que más contrasta). Con el botón **arcoíris**, al lado de la ✕, eliges un **color fijo** de la paleta o vuelves al automático (**A**).
    - Tiene su propio botón de **opacidad** (el cuadro medio transparente, junto al arcoíris), independiente del cajón.
+   - **FPS del juego (nuevo en la v2.3)**: cuentan solo el juego, sin los fondos animados. Se activan **una sola vez**:
+     - **AYN Thor y Retroid Pocket Duo**, sin PC: en el medidor, *Activar FPS del juego* → *Activar ahora*.
+     - **Anbernic RG DDS**, con un PC: activa la depuración USB, conecta la consola y ejecuta `adb shell pm grant com.ibied.fondo android.permission.DUMP`
    - Si tienes **ClusterTune**, el medidor muestra botones para cambiar de perfil: **Stock, Small, Medium y Large**. La primera vez ClusterTune te pide permiso: pulsa *Allow*, toca cualquier perfil y *Save*. Si no tienes ClusterTune, los botones no aparecen. Después de apagar o reiniciar la consola hay que abrir ClusterTune una vez; si no, la app te avisa con un botón para abrirlo.
 
    <img src="capturas/5-medidor.jpg" alt="Medidor de rendimiento" width="32%"> <img src="capturas/6-colores.jpg" alt="Paleta de colores" width="32%"> <img src="capturas/7-opacidad.jpg" alt="Opacidad del medidor" width="32%">
@@ -100,8 +104,8 @@ Si Android te pide elegir una aplicación de inicio, o *Clean Dual Screen* sale 
 - Se **adapta al tamaño de cada pantalla**. Probada en la **AYN Thor**, la **Retroid Pocket Duo** y la **Anbernic RG DDS** y con otros tamaños simulados.
 - Los **fondos de ejemplo** son originales y se publican como [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es): úsalos como quieras.
 - Los **vídeos y GIF** gastan más batería que una imagen, también mientras juegas. Cada uno se para cuando otra app tapa su pantalla. Que un vídeo se vea depende de los formatos que admita tu consola.
-- Con un fondo animado, los **FPS** del medidor pueden salir más altos que los del juego: en consolas como la AYN Thor el sistema cuenta las dos pantallas juntas. Para medir un juego, pon una imagen fija abajo.
-- En la **Anbernic RG DDS** el medidor no muestra los FPS ni la CPU (salen como `--`): su Android no deja que las apps los lean.
+- Si no activas los **FPS del juego**, el medidor enseña los de la pantalla (*FPS PANTALLA*), que con un fondo animado salen más altos; en la RG DDS sale `--`. En los emuladores se cuentan los fotogramas que el emulador saca en pantalla.
+- En la **Anbernic RG DDS** el medidor no muestra la CPU (sale como `--`): su Android no deja que las apps la lean.
 - En el medidor, si la consola tiene la GPU a frecuencia fija (modo rendimiento alto), el sistema no da su % de uso: verás los MHz y la temperatura.
 - Si no la usas como inicio y pulsas *Inicio* en la pantalla de abajo, se cierra y hay que volver a abrirla.
 
